@@ -1,0 +1,137 @@
+.pomodoro-timer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.timer-ring-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timer-ring-svg {
+  transform: rotate(-90deg);
+}
+
+.timer-ring-bg {
+  fill: none;
+  stroke: rgba(224, 232, 255, 0.08);
+}
+
+.timer-ring-progress {
+  fill: none;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s linear, stroke 0.5s ease;
+}
+
+.timer-ring-progress.work {
+  stroke: var(--primary);
+}
+
+.timer-ring-progress.shortBreak {
+  stroke: var(--success);
+}
+
+.timer-ring-progress.longBreak {
+  stroke: #9C27B0;
+}
+
+.timer-center-text {
+  position: absolute;
+  text-align: center;
+}
+
+.timer-time {
+  font-size: 28px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+  text-shadow: 0 0 10px rgba(0,0,0,1), 0 0 20px rgba(0,0,0,0.8);
+}
+
+.timer-phase {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  text-shadow: 0 0 8px rgba(0,0,0,1);
+}
+
+.timer-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.timer-btn {
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  text-shadow: 0 0 6px rgba(0,0,0,0.8);
+}
+
+.timer-btn.primary {
+  background: var(--primary);
+  color: var(--accent);
+}
+
+.timer-btn.primary:hover {
+  background: var(--primary-light);
+}
+
+.timer-btn.secondary {
+  background: rgba(224, 232, 255, 0.08);
+  color: var(--text-muted);
+}
+
+.timer-btn.secondary:hover {
+  background: rgba(224, 232, 255, 0.15);
+}
+
+.timer-btn.danger {
+  background: rgba(255, 68, 68, 0.2);
+  color: var(--danger);
+}
+
+.timer-btn.danger:hover {
+  background: rgba(255, 68, 68, 0.3);
+}
+
+.timer-sessions {
+  display: flex;
+  gap: 4px;
+}
+
+.timer-session-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(224, 232, 255, 0.15);
+}
+
+.timer-session-dot.completed {
+  background: var(--primary);
+}
+
+.break-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+  transition: background-color 0.5s ease;
+}
+
+.break-overlay.active {
+  background-color: rgba(0, 230, 118, 0.05);
+}
+
+.break-overlay.long-break {
+  background-color: rgba(156, 39, 176, 0.05);
+}

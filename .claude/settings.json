@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find . -type f -name *AI* -o -name *CLAUDE* -o -name *cursor* -o -name *rules*)"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+.xp-circle-group {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.xp-circle-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  position: relative;
+}
+
+.xp-circle-container.hot svg {
+  animation: hot-glow 2s ease-in-out infinite;
+}

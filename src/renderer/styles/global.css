@@ -1,0 +1,64 @@
+:root {
+  --primary: #e0e8ff;
+  --primary-light: #f0f4ff;
+  --primary-dark: #b0b8d0;
+  --accent: #e0e8ff;
+  --bg-dark: #000000;
+  --bg-card: rgba(224, 232, 255, 0.04);
+  --bg-card-hover: rgba(224, 232, 255, 0.08);
+  --text: #d0d8e8;
+  --text-muted: #7a8298;
+  --text-dim: #404860;
+  --danger: #ff2244;
+  --warning: #FFD700;
+  --success: #e0e8ff;
+  --orange: #FF8C00;
+  --border: rgba(224, 232, 255, 0.15);
+  --shadow: 0 0 20px rgba(224, 232, 255, 0.1);
+  --glow: 0 0 10px rgba(224, 232, 255, 0.4);
+  --radius: 4px;
+  --radius-sm: 2px;
+  --font: 'Consolas', 'Courier New', monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font);
+  border: none;
+  outline: none;
+}
+
+input, select, textarea {
+  font-family: var(--font);
+  outline: none;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(224, 232, 255, 0.2);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(224, 232, 255, 0.4);
+}
